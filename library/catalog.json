@@ -1,0 +1,349 @@
+{
+ "books": [
+  {
+   "id": "alice",
+   "title": "Alice's Adventures in Wonderland",
+   "short": "Alice in Wonderland",
+   "author": "Lewis Carroll",
+   "year": 1865,
+   "cat": "Classics",
+   "tags": [
+    "Fantasy",
+    "Children's"
+   ],
+   "blurb": "A bored afternoon turns strange when Alice follows a rabbit with a pocket watch.",
+   "source": "Project Gutenberg eBook #11",
+   "chapters": 12,
+   "paragraphs": 789,
+   "words": 26309,
+   "cover": "covers/alice.webp",
+   "v": "9557e313c5"
+  },
+  {
+   "id": "pride",
+   "title": "Pride and Prejudice",
+   "author": "Jane Austen",
+   "year": 1813,
+   "cat": "Classics",
+   "tags": [
+    "Romance"
+   ],
+   "blurb": "A rich new neighbour sets a family of five daughters talking.",
+   "source": "Project Gutenberg eBook #1342",
+   "chapters": 61,
+   "paragraphs": 2060,
+   "words": 121571,
+   "cover": "covers/pride.webp",
+   "v": "ee72b44186"
+  },
+  {
+   "id": "oz",
+   "title": "The Wonderful Wizard of Oz",
+   "short": "Wizard of Oz",
+   "author": "L. Frank Baum",
+   "year": 1900,
+   "cat": "Classics",
+   "tags": [
+    "Fantasy",
+    "Children's"
+   ],
+   "blurb": "A small grey farmhouse, a big Kansas sky, and a storm on the way.",
+   "source": "Project Gutenberg eBook #55",
+   "chapters": 24,
+   "paragraphs": 1104,
+   "words": 39109,
+   "cover": "covers/oz.webp",
+   "v": "db69cc0c92"
+  },
+  {
+   "id": "garden",
+   "title": "The Secret Garden",
+   "author": "Frances Hodgson Burnett",
+   "year": 1911,
+   "cat": "Classics",
+   "tags": [
+    "Children's"
+   ],
+   "blurb": "A lonely girl is sent to a house full of locked doors.",
+   "source": "Project Gutenberg eBook #113",
+   "chapters": 27,
+   "paragraphs": 2132,
+   "words": 80310,
+   "cover": "covers/garden.webp",
+   "v": "d744ac28d2"
+  },
+  {
+   "id": "peter",
+   "title": "Peter Pan",
+   "author": "J. M. Barrie",
+   "year": 1911,
+   "cat": "Classics",
+   "tags": [
+    "Fantasy",
+    "Children's"
+   ],
+   "blurb": "All children, except one, grow up.",
+   "source": "Project Gutenberg eBook #16",
+   "chapters": 17,
+   "paragraphs": 1653,
+   "words": 47017,
+   "cover": "covers/peter.webp",
+   "v": "c693c432e5"
+  },
+  {
+   "id": "women",
+   "title": "Little Women",
+   "author": "Louisa May Alcott",
+   "year": 1868,
+   "cat": "Classics",
+   "tags": [
+    "Romance",
+    "Children's"
+   ],
+   "blurb": "Four sisters face a Christmas without presents.",
+   "source": "Project Gutenberg eBook #514",
+   "chapters": 47,
+   "paragraphs": 3815,
+   "words": 185675,
+   "cover": "covers/women.webp",
+   "v": "c9456c9780"
+  },
+  {
+   "id": "sherlock",
+   "title": "The Adventures of Sherlock Holmes",
+   "short": "Sherlock Holmes",
+   "author": "Arthur Conan Doyle",
+   "year": 1892,
+   "cat": "Mystery",
+   "tags": [
+    "Classics"
+   ],
+   "blurb": "Twelve cases for the world’s most famous detective.",
+   "source": "Project Gutenberg eBook #1661",
+   "chapters": 12,
+   "paragraphs": 2527,
+   "words": 104347,
+   "cover": "covers/sherlock.webp",
+   "v": "532cba8be8"
+  },
+  {
+   "id": "aesop",
+   "title": "Aesop’s Fables",
+   "author": "Aesop, translated by George Fyler Townsend",
+   "year": 1867,
+   "cat": "Short reads",
+   "tags": [
+    "Classics",
+    "Children's"
+   ],
+   "blurb": "Hundreds of tiny stories, each with a point.",
+   "source": "Project Gutenberg eBook #21",
+   "chapters": 313,
+   "paragraphs": 427,
+   "words": 34072,
+   "cover": "covers/aesop.webp",
+   "v": "a783f0e25d"
+  },
+  {
+   "id": "tortoise",
+   "title": "The Tortoise and the Hare",
+   "author": "Aesop’s Fables",
+   "cat": "Short reads",
+   "tags": [
+    "Children's"
+   ],
+   "blurb": "Slow and steady, told in plain words.",
+   "sub": "A fable",
+   "source": "Retold in plain words for ReadEase",
+   "chapters": 1,
+   "paragraphs": 5,
+   "words": 119,
+   "cover": "covers/tortoise.webp",
+   "v": "79320d1502"
+  },
+  {
+   "id": "fox",
+   "title": "The Fox and the Grapes",
+   "author": "Aesop’s Fables",
+   "cat": "Short reads",
+   "tags": [
+    "Children's"
+   ],
+   "blurb": "A hungry fox, and grapes just out of reach.",
+   "sub": "A fable",
+   "source": "Retold in plain words for ReadEase",
+   "chapters": 1,
+   "paragraphs": 4,
+   "words": 66,
+   "cover": "covers/fox.webp",
+   "v": "37322eb1b9"
+  },
+  {
+   "id": "jungle",
+   "title": "The Jungle Book",
+   "author": "Rudyard Kipling",
+   "year": 1894,
+   "cat": "Adventure",
+   "tags": [
+    "Classics",
+    "Children's"
+   ],
+   "blurb": "A boy raised by wolves, a brave mongoose and a white seal.",
+   "source": "Project Gutenberg eBook #236",
+   "chapters": 14,
+   "paragraphs": 936,
+   "words": 50746,
+   "v": "fa8523b13c"
+  },
+  {
+   "id": "treasure",
+   "title": "Treasure Island",
+   "author": "Robert Louis Stevenson",
+   "year": 1883,
+   "cat": "Adventure",
+   "tags": [
+    "Classics"
+   ],
+   "blurb": "A map, a ship and a crew that cannot be trusted.",
+   "source": "Project Gutenberg eBook #120",
+   "chapters": 34,
+   "paragraphs": 1375,
+   "words": 67655,
+   "v": "9b2fbb665e"
+  },
+  {
+   "id": "timemachine",
+   "title": "The Time Machine",
+   "author": "H. G. Wells",
+   "year": 1895,
+   "cat": "Adventure",
+   "tags": [
+    "Classics",
+    "Fantasy"
+   ],
+   "blurb": "An inventor travels to the far future and finds two kinds of people.",
+   "source": "Project Gutenberg eBook #35",
+   "chapters": 17,
+   "paragraphs": 306,
+   "words": 32310,
+   "v": "61df6e8e25"
+  },
+  {
+   "id": "carol",
+   "title": "A Christmas Carol",
+   "author": "Charles Dickens",
+   "year": 1843,
+   "cat": "Classics",
+   "tags": [
+    "Fantasy"
+   ],
+   "blurb": "Three spirits visit a mean old man on Christmas Eve.",
+   "source": "Project Gutenberg eBook #46",
+   "chapters": 5,
+   "paragraphs": 709,
+   "words": 28402,
+   "v": "743da6fbd8"
+  },
+  {
+   "id": "willows",
+   "title": "The Wind in the Willows",
+   "author": "Kenneth Grahame",
+   "year": 1908,
+   "cat": "Children's",
+   "tags": [
+    "Classics",
+    "Fantasy"
+   ],
+   "blurb": "Mole, Rat, Badger and the troublesome Mr. Toad.",
+   "source": "Project Gutenberg eBook #289",
+   "chapters": 12,
+   "paragraphs": 916,
+   "words": 58290,
+   "v": "ccd8f08107"
+  },
+  {
+   "id": "happyprince",
+   "title": "The Happy Prince",
+   "short": "The Happy Prince",
+   "author": "Oscar Wilde",
+   "year": 1888,
+   "cat": "Short reads",
+   "tags": [
+    "Classics",
+    "Children's",
+    "Fantasy"
+   ],
+   "blurb": "Five fairy tales about kindness and what it costs.",
+   "source": "Project Gutenberg eBook #902",
+   "chapters": 5,
+   "paragraphs": 397,
+   "words": 16145,
+   "v": "ed67cbc1cd"
+  },
+  {
+   "id": "justso",
+   "title": "Just So Stories",
+   "author": "Rudyard Kipling",
+   "year": 1902,
+   "cat": "Children's",
+   "tags": [
+    "Classics",
+    "Short reads"
+   ],
+   "blurb": "Playful tales of how the animals got to be the way they are.",
+   "source": "Project Gutenberg eBook #2781",
+   "chapters": 11,
+   "paragraphs": 634,
+   "words": 26541,
+   "v": "440855707e"
+  },
+  {
+   "id": "gitanjali",
+   "title": "Gitanjali",
+   "author": "Rabindranath Tagore",
+   "year": 1912,
+   "cat": "Poetry",
+   "tags": [
+    "Classics"
+   ],
+   "blurb": "Song offerings: short prose poems on love, nature and the divine.",
+   "source": "Project Gutenberg eBook #7164",
+   "chapters": 103,
+   "paragraphs": 410,
+   "words": 12034,
+   "v": "3333a483dc"
+  },
+  {
+   "id": "anne",
+   "title": "Anne of Green Gables",
+   "author": "L. M. Montgomery",
+   "year": 1908,
+   "cat": "Classics",
+   "tags": [
+    "Children's"
+   ],
+   "blurb": "A talkative orphan arrives at a farm that asked for a boy.",
+   "source": "Project Gutenberg eBook #45",
+   "chapters": 38,
+   "paragraphs": 1788,
+   "words": 101964,
+   "v": "322eec5eaf"
+  },
+  {
+   "id": "wild",
+   "title": "The Call of the Wild",
+   "author": "Jack London",
+   "year": 1903,
+   "cat": "Adventure",
+   "tags": [
+    "Classics"
+   ],
+   "blurb": "A stolen house dog learns to survive in the frozen north.",
+   "source": "Project Gutenberg eBook #215",
+   "chapters": 7,
+   "paragraphs": 331,
+   "words": 31716,
+   "v": "52ac6268f3"
+  }
+ ]
+}
