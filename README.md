@@ -23,8 +23,18 @@ Only add books that are out of copyright or that you have permission to share.
 
 To keep the library on another address, change `LIBRARY` at the top of `app.js`. That site must allow cross-origin (CORS) requests.
 
+## Accounts (Firebase Authentication)
+Sign-up, login, Google sign-in, email confirmation, password reset and account deletion are in `auth.js`. Everyone needs an account: signed-out people only see the welcome, sign-up and login screens. If `config.js` has no Firebase config, nobody can get in.
+1. Create a project at https://console.firebase.google.com
+2. Authentication, Sign-in method: enable Email/Password, and Google if wanted (then set `GOOGLE_SIGN_IN` to true in `config.js`)
+3. Authentication, Settings, Authorized domains: add `sonikuldeeep.github.io`
+4. Authentication, Settings, Password policy: require at least 8 characters
+5. Project settings, Your apps, Web: register the app and copy its config into `config.js`
+
+The web config is public by design. Never commit a service-account key.
+
 ## Not connected yet
-- Accounts, Google/Apple sign-in, password reset, sync, sharing and invites need a server. Everything is stored in the browser.
+- Sync, sharing and invites need a database. Books, notes, progress and settings are stored in the browser, even when signed in.
 - Simplify uses versions prepared in advance, for the two short reads and a few opening paragraphs of Alice, Pride and Prejudice and Little Women. The user's own files need an AI service.
 - Community shows made-up people.
 
